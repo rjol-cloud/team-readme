@@ -8,12 +8,14 @@ This repository is for our branching and merge conflict activity.
 | ------------------------ | --------- | ------------------------------------- |
 | Russell Jacob O. Labordo | Student A | https://github.com/rjol-cloud         |
 |  Lexie Anika H. Husain   | Student B | https://github.com/Husain-LexieAnikaH |
+## Tools We Use
+- GitHub
+- Facebook Messenger 
 ## Meeting Schedule
 | Day | Time |
 | --- | --- |
-| **Monday** | 4:00 AM – 5:00 AM |
-| **Wednesday** | 3:30 PM – 4:20 PM |
-| **Thursday** | 3:30 PM – 4:20 PM |
+| **Wednesday** | 3:25 PM – 4:15 PM |
+| **Thursday** | 3:25 PM – 4:15 PM |
 ## Contact
 Ask us questions through the Issues tab.
 ##  Learning Goals
