@@ -11,6 +11,11 @@ This repository is for our branching and merge conflict activity.
 ## Tools We Use
 - GitHub
 - Facebook Messenger 
+## Meeting Schedule
+| Day | Time |
+| --- | --- |
+| **Wednesday** | 3:25 PM – 4:15 PM |
+| **Thursday** | 3:25 PM – 4:15 PM |
 ## Contact
 Ask us questions through the Issues tab.
 ##  Learning Goals
