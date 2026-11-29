@@ -8,6 +8,9 @@ This repository is for our branching and merge conflict activity.
 | ------------------------ | --------- | ------------------------------------- |
 | Russell Jacob O. Labordo | Student A | https://github.com/rjol-cloud         |
 |  Lexie Anika H. Husain   | Student B | https://github.com/Husain-LexieAnikaH |
+## Tools We Use
+- GitHub
+- Facebook Messenger 
 ## Meeting Schedule
 | Day | Time |
 | --- | --- |
