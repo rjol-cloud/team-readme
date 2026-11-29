@@ -1,6 +1,6 @@
 # Team Name
 ## About
-Our course is in Computer Science 3, from Grade-9 Cesium, and our teacher is Sir Kyle Enorio
+Our course is in Computer Science 3, from Grade-9 Cesium, and our teacher is Sir Kyle Enorio.
 This repository is for our branching and merge conflict activity.
 ## Members 
 |           Name           |   Role    |             GitHub Username           | 
