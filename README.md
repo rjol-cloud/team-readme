@@ -1,4 +1,11 @@
 # Team Name
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
 ## About
 We are Grade 9 Cesium students collaborating to master GitHub branching, pull requests, and merge conflict resolution.
 Our course is in Computer Science 3, from Grade-9 Cesium, and our teacher is Sir Kyle Enorio.
