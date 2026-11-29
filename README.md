@@ -1,5 +1,6 @@
 # Team Name
 ## About
+We are Grade 9 Cesium students collaborating to master GitHub branching, pull requests, and merge conflict resolution.
 This repository is for our branching and merge conflict activity.
 ## Members 
 |           Name           |   Role    |             GitHub Username           | 
